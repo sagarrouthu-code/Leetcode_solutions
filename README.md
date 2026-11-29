@@ -70,4 +70,16 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
