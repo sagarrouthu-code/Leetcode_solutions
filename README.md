@@ -87,4 +87,8 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0155-min-stack) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
