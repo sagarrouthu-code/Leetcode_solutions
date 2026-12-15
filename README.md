@@ -27,6 +27,7 @@
 | [0136-single-number](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0189-rotate-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -46,6 +47,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quicksort
 |  |
 | ------- |
@@ -62,6 +64,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -129,4 +132,12 @@
 | [1934-confirmation-rate](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/1934-confirmation-rate) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/sagarrouthu-code/Leetcode_solutions/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
